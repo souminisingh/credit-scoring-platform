@@ -1,0 +1,25 @@
+﻿# Node
+node_modules/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Dataset
+dataset/
+
+# Environment
+.env
+
+# ML Models
+*.pkl
+*.joblib
+*.h5
+
+# Build
+dist/
+build/
+
+# VS Code
+.vscode/
